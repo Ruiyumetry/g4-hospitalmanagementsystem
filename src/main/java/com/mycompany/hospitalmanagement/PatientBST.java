@@ -2,7 +2,6 @@ package com.mycompany.hospitalmanagement;
 
 import java.util.LinkedList;
 
-// Binary search tree that organizes patients by ID
 public class PatientBST {
 
     private static class Node {
@@ -32,7 +31,7 @@ public class PatientBST {
         }else if(patient.getId() > node.data.getId()){
             node.right = insert(node.right, patient);
         }else{
-            node.data = patient; // same ID: replace the old record
+            node.data = patient; 
         }
         return node;
     }
@@ -75,7 +74,7 @@ public class PatientBST {
             if(node.right == null){
                 return node.left;
             }
-            // two children: replace with the smallest node of the right subtree
+            
             Node smallest = node.right;
             while(smallest.left != null){
                 smallest = smallest.left;
@@ -86,7 +85,7 @@ public class PatientBST {
         return node;
     }
 
-    // In-order traversal gives patients sorted by ID
+
     public LinkedList<Patient> inorder(){
         LinkedList<Patient> list = new LinkedList<>();
         inorder(root, list);
