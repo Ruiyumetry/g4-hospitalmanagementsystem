@@ -193,7 +193,6 @@ public class AppointmentManagement extends JFrame implements ActionListener{
         }
     }
 
-    // Puts every patient in the BST (for searching by name) and the hash table (for verification)
     private void loadPatients(){
         patientTree.clear();
         patientHash.clear();
@@ -228,7 +227,6 @@ public class AppointmentManagement extends JFrame implements ActionListener{
         }
     }
 
-    // Puts every scheduled appointment in the priority queue
     private void loadQueue(){
         appointmentQueue.clear();
         try(Connection conn = DBConnection.getConnection();
@@ -341,7 +339,6 @@ public class AppointmentManagement extends JFrame implements ActionListener{
         }
     }
 
-    // The head of the priority queue is the most urgent appointment
     private void callNextPatient(){
         showQueue();
         if(appointmentQueue.isEmpty()){
