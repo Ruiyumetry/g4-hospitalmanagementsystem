@@ -15,7 +15,7 @@ public class MainMenu extends JFrame implements ActionListener{
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
-        //Header
+        
         hdrMenu = new JLabel("Hospital Management System");
         hdrMenu.setBounds(100, 30, 250, 30);
         add(hdrMenu);
@@ -44,7 +44,7 @@ public class MainMenu extends JFrame implements ActionListener{
         btnLogout.setBounds(100, 350, 200, 40);
         add(btnLogout);
 
-        // Add to ActionListener
+        
         btnPatients.addActionListener(this);
         btnDoctors.addActionListener(this);
         btnAppointments.addActionListener(this);
