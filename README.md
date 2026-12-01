@@ -18,7 +18,7 @@ Class Structure:
 Data Structures/Algorithms:
 - Use a binary search tree for organizing patients by ID.
 - Implement priority queues for managing appointment scheduling based on urgency.
-- Use hashing for quick patient verification.
+- Use hashing for quick patient verification
   
 
 
