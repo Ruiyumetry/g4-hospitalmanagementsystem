@@ -263,7 +263,7 @@ public class AppointmentManagement extends JFrame implements ActionListener{
         return "(deleted)";
     }
 
-    // Returns the Appt ID of the selected row in the appointments table, or -1
+    
     private int getSelectedAppointmentId(){
         int row = tblAppointments.getSelectedRow();
         if(row == -1){
@@ -302,7 +302,7 @@ public class AppointmentManagement extends JFrame implements ActionListener{
                 JOptionPane.showMessageDialog(this, "There are no doctors yet. Add a doctor first.");
                 return;
             }
-            // hash table lookup verifies the patient
+            
             if(!patientHash.verify(patientId, patientName)){
                 JOptionPane.showMessageDialog(this, "Patient verification failed. Please search the patient again.", "Verification Failed", JOptionPane.ERROR_MESSAGE);
                 return;
