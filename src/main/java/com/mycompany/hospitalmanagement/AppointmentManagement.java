@@ -33,7 +33,7 @@ public class AppointmentManagement extends JFrame implements ActionListener{
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
-        //Header
+        
         hdrAppointments = new JLabel("Appointment Management");
         hdrAppointments.setBounds(350, 10, 250, 30);
         add(hdrAppointments);
@@ -148,7 +148,7 @@ public class AppointmentManagement extends JFrame implements ActionListener{
         scpAppointments.setBounds(30, 455, 820, 190);
         add(scpAppointments);
 
-        // Add to ActionListener
+        
         btnSearch.addActionListener(this);
         btnShowAll.addActionListener(this);
         btnSchedule.addActionListener(this);
@@ -401,7 +401,7 @@ public class AppointmentManagement extends JFrame implements ActionListener{
         }
     }
 
-    // Shows the scheduled appointments in priority order (most urgent first)
+    
     private void showQueue(){
         mdlAppointments.setRowCount(0);
         for(Appointment a : appointmentQueue.getOrderedList()){
